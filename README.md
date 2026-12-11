@@ -94,3 +94,5 @@ library(exams2forms)
 exams2forms("quizzes/swisscapital.Rmd", title = 'test quiz', solution=FALSE)
 ```
 ````
+
+New content ...
