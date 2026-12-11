@@ -60,7 +60,7 @@
     "href": "slides/Replicability_Crisis/OS-M1-S1-Replicability-slides.slide.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070656f706c652d67726f75702073697a653d3178203e7d7d-your-current-understanding-of-key-terms-6-min",
     "title": "Threats to credible research: Where are we at?",
     "section": " Your current understanding of key terms (6 min)",
-    "text": "Your current understanding of key terms (6 min)\nThink - Pair - Share\n\nThink (2 min): For yourself: Write down a definition for those key terms: Replicability, Replication, Reproduction, p-hacking(without internet search - your current understanding)\nPair (2 min): Discuss your definitions with your neighbour\nShare (2 min): Share your definitions with the larger group\n\n\n\n\n\n                    \n                    \n                \n\n                    \n                    \n                \n\n                    \n                    \n                \n\n\n\n\n\n\n\n\nNote - this is not a test!\n\n\nThese terms probably have not been covered in your courses yet. We just want to see what your current understanding of these terms is."
+    "text": "Your current understanding of key terms (6 min)\nThink - Pair - Share\n\nThink (2 min): For yourself: Write down a definition for those key terms: Replicability, Replication, Reproduction, p-hacking(without internet search - your current understanding)\nPair (2 min): Discuss your definitions with your neighbour\nShare (2 min): Share your definitions with the larger group\n\n\n\n\n\n                    \n                    \n                \n\n                    \n                    \n                \n\n                    \n                    \n                \n\n\n\n\n\n\n\nNote - this is not a test!\n\n\nThese terms probably have not been covered in your courses yet. We just want to see what your current understanding of these terms is."
   },
   {
     "objectID": "slides/Replicability_Crisis/OS-M1-S1-Replicability-slides.slide.html#covered-in-this-session",
@@ -263,7 +263,7 @@
     "href": "slides/Replicability_Crisis/OS-M1-S1-Replicability-slides.slide.html#how-to-become-a-professor-1",
     "title": "Threats to credible research: Where are we at?",
     "section": "How to become a professor?",
-    "text": "How to become a professor?\n\n\n\n\n\n\n\nPublication Pressure\n\n\n“Researchers are not rewarded for being right, but rather for publishing a lot.”\n\n\n\n\n\n\n\n\n\n\nConsequence: “Publish or Perish” culture\n\n\nResearchers try to publish as much as they can and to outperform their peers [@schmidtCreatingSPACEEvolve2021].\n\n\n\n\nNelson, Simmons, & Simonsohn (2012); Nosek, Spies, Motyl (2012); Munafo (2016)\n\n\nPresenter Notes: First, we have the issue of publication pressure. Publications are currently the go-to measure of academic success. Papers help researchers being considered for permanent positions, for grants, and for becoming and remaining visible in the respective research fields. However, a consequence of published papers being so important is that researchers try to publish as much as they can.\nWhy published papers are useful:\n\nGetting a job in academia\nBeing awarded grant money for your research\nBeing visible in the respective research field\n\nInstructor Notes: Check if learners are aware of the publication process in broad terms and check if they understand what grants means in this context."
+    "text": "How to become a professor?\n\n\n\n\n\n\nPublication Pressure\n\n\n“Researchers are not rewarded for being right, but rather for publishing a lot.”\n\n\n\n\n\n\n\n\n\nConsequence: “Publish or Perish” culture\n\n\nResearchers try to publish as much as they can and to outperform their peers [@schmidtCreatingSPACEEvolve2021].\n\n\n\n\nNelson, Simmons, & Simonsohn (2012); Nosek, Spies, Motyl (2012); Munafo (2016)\n\n\nPresenter Notes: First, we have the issue of publication pressure. Publications are currently the go-to measure of academic success. Papers help researchers being considered for permanent positions, for grants, and for becoming and remaining visible in the respective research fields. However, a consequence of published papers being so important is that researchers try to publish as much as they can.\nWhy published papers are useful:\n\nGetting a job in academia\nBeing awarded grant money for your research\nBeing visible in the respective research field\n\nInstructor Notes: Check if learners are aware of the publication process in broad terms and check if they understand what grants means in this context."
   },
   {
     "objectID": "slides/Replicability_Crisis/OS-M1-S1-Replicability-slides.slide.html#ok-i-need-a-lot-of-publications",
@@ -1411,7 +1411,7 @@
     "href": "slides/Power-Analysis_General_Intro/Power-Analysis-general-intro.slide.html#how-to-do-a-power-analysis",
     "title": "Power Analysis: Introduction",
     "section": "How to do a power analysis",
-    "text": "How to do a power analysis\n\n\n\n\n\n\nflowchart LR\n    L[\"&lt;b&gt;Significance Level&lt;/b&gt;&lt;br&gt;0.05? 0.005 (Benjamin et al., 2018)?&lt;br&gt;justify your alpha (Lakens et al., 2018)?\"]\n    D[\"&lt;b&gt;Desired Power&lt;/b&gt;&lt;br&gt;usually 80%, 90% recommended for&lt;br&gt;critical studies (Bondavera, 2013)\"]\n    E[\"&lt;b&gt;Effect Size&lt;/b&gt;&lt;br&gt;(see Part II of the workshop)\"]\n    S[\"&lt;b&gt;Sample Size&lt;/b&gt;\"]\n    \n    L --&gt; S\n    D --&gt; S\n    E --&gt; S\n\n\n\n\n\n\n\n\n\nBenjamin et al. (2018). Redefine statistical significance. doi:10.1038/s41562-017-0189-z; Lakens et al. (2018). Justify your alpha. doi:10.1038/s41562-018-0311-x"
+    "text": "How to do a power analysis\n\n\n\n\n\n\n\nflowchart LR\n    L[\"&lt;b&gt;Significance Level&lt;/b&gt;&lt;br&gt;0.05? 0.005 (Benjamin et al., 2018)?&lt;br&gt;justify your alpha (Lakens et al., 2018)?\"]\n    D[\"&lt;b&gt;Desired Power&lt;/b&gt;&lt;br&gt;usually 80%, 90% recommended for&lt;br&gt;critical studies (Bondavera, 2013)\"]\n    E[\"&lt;b&gt;Effect Size&lt;/b&gt;&lt;br&gt;(see Part II of the workshop)\"]\n    S[\"&lt;b&gt;Sample Size&lt;/b&gt;\"]\n    \n    L --&gt; S\n    D --&gt; S\n    E --&gt; S\n\n\n\n\n\n\n\n\n\nBenjamin et al. (2018). Redefine statistical significance. doi:10.1038/s41562-017-0189-z; Lakens et al. (2018). Justify your alpha. doi:10.1038/s41562-018-0311-x"
   },
   {
     "objectID": "slides/Power-Analysis_General_Intro/Power-Analysis-general-intro.slide.html#power-is-a-frequentist-property---beware-of-fallacies",
@@ -1761,7 +1761,7 @@
     "href": "slides/Power-Analysis_General_Intro/Power-Analysis-general-intro.html#how-to-do-a-power-analysis",
     "title": "Power Analysis: Introduction",
     "section": "How to do a power analysis",
-    "text": "How to do a power analysis\n\n\n\n\n\n\nflowchart LR\n    L[\"&lt;b&gt;Significance Level&lt;/b&gt;&lt;br&gt;0.05? 0.005 (Benjamin et al., 2018)?&lt;br&gt;justify your alpha (Lakens et al., 2018)?\"]\n    D[\"&lt;b&gt;Desired Power&lt;/b&gt;&lt;br&gt;usually 80%, 90% recommended for&lt;br&gt;critical studies (Bondavera, 2013)\"]\n    E[\"&lt;b&gt;Effect Size&lt;/b&gt;&lt;br&gt;(see Part II of the workshop)\"]\n    S[\"&lt;b&gt;Sample Size&lt;/b&gt;\"]\n    \n    L --&gt; S\n    D --&gt; S\n    E --&gt; S\n\n\n\n\n\n\n\n\n\nBenjamin et al. (2018). Redefine statistical significance. doi:10.1038/s41562-017-0189-z; Lakens et al. (2018). Justify your alpha. doi:10.1038/s41562-018-0311-x"
+    "text": "How to do a power analysis\n\n\n\n\n\n\n\nflowchart LR\n    L[\"&lt;b&gt;Significance Level&lt;/b&gt;&lt;br&gt;0.05? 0.005 (Benjamin et al., 2018)?&lt;br&gt;justify your alpha (Lakens et al., 2018)?\"]\n    D[\"&lt;b&gt;Desired Power&lt;/b&gt;&lt;br&gt;usually 80%, 90% recommended for&lt;br&gt;critical studies (Bondavera, 2013)\"]\n    E[\"&lt;b&gt;Effect Size&lt;/b&gt;&lt;br&gt;(see Part II of the workshop)\"]\n    S[\"&lt;b&gt;Sample Size&lt;/b&gt;\"]\n    \n    L --&gt; S\n    D --&gt; S\n    E --&gt; S\n\n\n\n\n\n\n\n\n\nBenjamin et al. (2018). Redefine statistical significance. doi:10.1038/s41562-017-0189-z; Lakens et al. (2018). Justify your alpha. doi:10.1038/s41562-018-0311-x"
   },
   {
     "objectID": "slides/Power-Analysis_General_Intro/Power-Analysis-general-intro.html#power-is-a-frequentist-property---beware-of-fallacies",
@@ -1789,7 +1789,7 @@
     "href": "slides/Power-Analysis_General_Intro/Power-Analysis-general-intro.html#section-2",
     "title": "Power Analysis: Introduction",
     "section": "",
-    "text": "this part is not finished as I was unable to find a way to include the text outside the box while not putting another box around it -&gt; see code below\n\n\n\n\n\n\nflowchart TB\n    c1--&gt;a2\n    subgraph one\n    a2\n    end\n    subgraph two\n    b1--&gt;b2\n    end\n    subgraph three\n    c1--&gt;c2\n    end"
+    "text": "this part is not finished as I was unable to find a way to include the text outside the box while not putting another box around it -&gt; see code below\n\n\n\n\n\n\n\nflowchart TB\n    c1--&gt;a2\n    subgraph one\n    a2\n    end\n    subgraph two\n    b1--&gt;b2\n    end\n    subgraph three\n    c1--&gt;c2\n    end"
   },
   {
     "objectID": "slides/Power-Analysis_General_Intro/Power-Analysis-general-intro.html#section-3",
@@ -2748,7 +2748,7 @@
     "href": "slides/Empra-Orga/Empra-Orga.slide.html#hausarbeit-4",
     "title": "Forschungsorientierte Praktikum I – Grundlagen der Forschung",
     "section": "Hausarbeit",
-    "text": "Hausarbeit\nBewertungsschema\nSeit der PStO 2025 gibt es keine Note mehr, sondern nur noch bestanden/nicht bestanden.\n\n\n\n\n❓ Hinweis\n\n\nSind Studierende mit einer früheren PStO hier, die eine Note brauchen?\n\n\n\n\nDie Leistung wird standardisiert nach einem Bewertungsschema bewertet. Das ist auch eine Checkliste, was am Ende alles in den Bericht rein muss."
+    "text": "Hausarbeit\nBewertungsschema\nSeit der PStO 2025 gibt es keine Note mehr, sondern nur noch bestanden/nicht bestanden.\n\n\n\n❓ Hinweis\n\n\nSind Studierende mit einer früheren PStO hier, die eine Note brauchen?\n\n\n\nDie Leistung wird standardisiert nach einem Bewertungsschema bewertet. Das ist auch eine Checkliste, was am Ende alles in den Bericht rein muss."
   },
   {
     "objectID": "slides/Empra-Orga/Empra-Orga.slide.html#hausarbeit-5",
@@ -3623,7 +3623,7 @@
     "href": "slides/Causality/Causality.html#from-correlation-to-causality",
     "title": "Causality",
     "section": "From correlation to causality",
-    "text": "From correlation to causality\n\n\nObservation:\n\nOn days where participants go running, they report a better well-being in the evening.\n\nInterpretation:\n\nRunning is good for your well-being!\n\nBut: Correlation does not imply causation!\n\n\n\n\n\n\n\n\ngraph LR\n    A[\"&lt;div style='padding:20px;width:200px;height:auto;background-color:#add8e6;border:2px solid #000;font-size:24px;color:#000;'&gt;Running&lt;/div&gt;\"] \n    &lt;--&gt; \n    B[\"&lt;div style='padding:20px;width:200px;height:auto;background-color:#add8e6;border:2px solid #000;font-size:24px;color:#000;'&gt;Wellbeing&lt;/div&gt;\"]\n\n    linkStyle 0 stroke-width:2px,stroke:#000,color:#000"
+    "text": "From correlation to causality\n\n\nObservation:\n\nOn days where participants go running, they report a better well-being in the evening.\n\nInterpretation:\n\nRunning is good for your well-being!\n\nBut: Correlation does not imply causation!\n\n\n\n\n\n\n\n\n\ngraph LR\n    A[\"&lt;div style='padding:20px;width:200px;height:auto;background-color:#add8e6;border:2px solid #000;font-size:24px;color:#000;'&gt;Running&lt;/div&gt;\"] \n    &lt;--&gt; \n    B[\"&lt;div style='padding:20px;width:200px;height:auto;background-color:#add8e6;border:2px solid #000;font-size:24px;color:#000;'&gt;Wellbeing&lt;/div&gt;\"]\n\n    linkStyle 0 stroke-width:2px,stroke:#000,color:#000"
   },
   {
     "objectID": "slides/Causality/Causality.html#underlying-causal-structure",
@@ -3742,7 +3742,7 @@
     "href": "slides/Causality/Causality.slide.html#from-correlation-to-causality",
     "title": "Causality",
     "section": "From correlation to causality",
-    "text": "From correlation to causality\n\n\nObservation:\n\nOn days where participants go running, they report a better well-being in the evening.\n\nInterpretation:\n\nRunning is good for your well-being!\n\nBut: Correlation does not imply causation!\n\n\n\n\n\n\n\n\ngraph LR\n    A[\"&lt;div style='padding:20px;width:200px;height:auto;background-color:#add8e6;border:2px solid #000;font-size:24px;color:#000;'&gt;Running&lt;/div&gt;\"] \n    &lt;--&gt; \n    B[\"&lt;div style='padding:20px;width:200px;height:auto;background-color:#add8e6;border:2px solid #000;font-size:24px;color:#000;'&gt;Wellbeing&lt;/div&gt;\"]\n\n    linkStyle 0 stroke-width:2px,stroke:#000,color:#000"
+    "text": "From correlation to causality\n\n\nObservation:\n\nOn days where participants go running, they report a better well-being in the evening.\n\nInterpretation:\n\nRunning is good for your well-being!\n\nBut: Correlation does not imply causation!\n\n\n\n\n\n\n\n\n\ngraph LR\n    A[\"&lt;div style='padding:20px;width:200px;height:auto;background-color:#add8e6;border:2px solid #000;font-size:24px;color:#000;'&gt;Running&lt;/div&gt;\"] \n    &lt;--&gt; \n    B[\"&lt;div style='padding:20px;width:200px;height:auto;background-color:#add8e6;border:2px solid #000;font-size:24px;color:#000;'&gt;Wellbeing&lt;/div&gt;\"]\n\n    linkStyle 0 stroke-width:2px,stroke:#000,color:#000"
   },
   {
     "objectID": "slides/Causality/Causality.slide.html#underlying-causal-structure",
